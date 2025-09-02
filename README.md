@@ -28,7 +28,7 @@ All source code is stored in privately to maintain academic integrity. For sampl
 
 ---
 ## IN PROGRESS: 
-## 📊 CS218 – Introduction to Systems Programming
+## 🤖 CS218 – Introduction to Systems Programming
 **Language:** Assembly  
 - Algorithms from systems programming including conversion, buffering, device drivers, assemblers and loaders. 
 - Use of system services, macros, and linkage conventions. 
